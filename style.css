@@ -92,3 +92,10 @@ section img{height:90vw}
 strong{font-size:7vw}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+address a{display:block;width:fit-content;padding:10px 0;font:22px Georgia,serif;text-decoration:underline;text-underline-offset:6px;text-decoration-color:#a22438}
+.homeLink{padding:12px 0}
+@media(max-width:900px){
+.homeLink{margin-left:auto}
+.ask{margin:0 5vw}
+.contact div{grid-row:1}
+}
